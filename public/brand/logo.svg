@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 100" fill="none">
+  <!-- Circle mark -->
+  <circle cx="150" cy="50" r="45" stroke="currentColor" stroke-width="2" fill="none"/>
+  <!-- Text: The Se7en -->
+  <text x="50%" y="58%" font-family="Georgia, serif" font-size="28" fill="currentColor" text-anchor="middle" dominant-baseline="middle" letter-spacing="-1">The Se7en</text>
+</svg>

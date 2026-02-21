@@ -1,0 +1,130 @@
+[
+    {
+        "id": "living-room-series-feb-26",
+        "slug": "living-room-series-feb-26",
+        "title": "The Living Room Series",
+        "subtitle": "Open Mic + Live Performance",
+        "date": "2026-02-25",
+        "time": "7:00 PM – 11:00 PM",
+        "category": "music",
+        "tags": [
+            "Open Mic",
+            "Live Music",
+            "Creative"
+        ],
+        "description": "Brooklyn's most intimate creative gathering. Every Wednesday, The Living Room Series brings together musicians, poets, visual artists, and the culturally curious for an evening of raw, unfiltered expression.",
+        "featuredArtist": "Rotating Spotlight",
+        "capacity": "Intimate — arrive early",
+        "price": "Free admission",
+        "rsvpUrl": "#rsvp",
+        "image": "/images/living-room-hero.jpg",
+        "featured": true,
+        "recurring": true,
+        "recurringDay": "Wednesday"
+    },
+    {
+        "id": "ade-sounds-live",
+        "slug": "ade-sounds-live",
+        "title": "Ade Sounds Live @ The Se7en",
+        "subtitle": "Afrobeats · Amapiano · Dancehall · Soca",
+        "date": "2026-02-28",
+        "time": "9:00 PM – 2:00 AM",
+        "category": "music",
+        "tags": [
+            "Afrobeats",
+            "Amapiano",
+            "Live DJ"
+        ],
+        "description": "A night of pan-African sound. Ade brings the diaspora together across Afrobeats, Amapiano, Dancehall, and Soca — in the intimate rooms of Se7en.",
+        "capacity": "Limited capacity",
+        "price": "$20 advance · $25 door",
+        "rsvpUrl": "#rsvp",
+        "image": "/images/gallery-4.jpg",
+        "featured": true,
+        "recurring": false
+    },
+    {
+        "id": "creative-industry-mixer",
+        "slug": "creative-industry-mixer",
+        "title": "Creative Industry Mixer",
+        "subtitle": "Fashion · Media · Art · Tech",
+        "date": "2026-03-05",
+        "time": "7:00 PM – 10:00 PM",
+        "category": "creative",
+        "tags": [
+            "Networking",
+            "Fashion",
+            "Creative"
+        ],
+        "description": "An intimate gathering for Brooklyn's creative class — designers, editors, curators, directors, and makers. Connect, collaborate, and culture-build over cocktails.",
+        "capacity": "75 guests",
+        "price": "$15 RSVP",
+        "rsvpUrl": "#rsvp",
+        "image": "/images/gallery-1.jpg",
+        "featured": false,
+        "recurring": false
+    },
+    {
+        "id": "nyfw-afterparty-march",
+        "slug": "nyfw-afterparty-march",
+        "title": "Post-Show: NYFW Afterparty",
+        "subtitle": "Fashion Week Edition",
+        "date": "2026-09-12",
+        "time": "10:00 PM – Late",
+        "category": "fashion",
+        "tags": [
+            "NYFW",
+            "Fashion",
+            "Afterparty"
+        ],
+        "description": "Where the industry de-compresses. As NYFW wraps its final nights, The Se7en opens its doors for the afterparty — curated music, a fashion-forward crowd, and the energy only Brooklyn delivers.",
+        "capacity": "By RSVP only",
+        "price": "Invite only",
+        "rsvpUrl": "#inquire",
+        "image": "/images/gallery-2.jpg",
+        "featured": false,
+        "recurring": false
+    },
+    {
+        "id": "listening-session-vinyl",
+        "slug": "listening-session-vinyl",
+        "title": "Vinyl Listening Session",
+        "subtitle": "Curated Sound in the Dark",
+        "date": "2026-03-12",
+        "time": "7:00 PM – 10:00 PM",
+        "category": "music",
+        "tags": [
+            "Vinyl",
+            "Listening",
+            "Intimate"
+        ],
+        "description": "No phones, no distractions — just music, intention, and company. A curated vinyl listening session in the intimate rooms of The Se7en. Limited seating.",
+        "capacity": "40 guests",
+        "price": "$25",
+        "rsvpUrl": "#rsvp",
+        "image": "/images/gallery-3.jpg",
+        "featured": false,
+        "recurring": false
+    },
+    {
+        "id": "college-org-night",
+        "slug": "college-org-night",
+        "title": "College Organization Night",
+        "subtitle": "Your Campus, Our Venue",
+        "date": "2026-03-19",
+        "time": "8:00 PM – 12:00 AM",
+        "category": "corporate",
+        "tags": [
+            "College",
+            "Social",
+            "Networking"
+        ],
+        "description": "The Se7en partners with college organizations across NYC for semi-private hosted evenings — combining social gathering with cultural programming.",
+        "capacity": "Private rental",
+        "price": "Contact for pricing",
+        "rsvpUrl": "#inquire",
+        "image": "/images/gallery-6.jpg",
+        "featured": false,
+        "recurring": false
+    }
+]

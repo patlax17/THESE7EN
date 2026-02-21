@@ -1,0 +1,131 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500&family=Inter:wght@300;400;500;600&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --font-cormorant: 'Cormorant Garamond', Georgia, serif;
+  --font-inter: 'Inter', system-ui, sans-serif;
+  --color-black: #0B0B0B;
+  --color-charcoal: #1A1A1A;
+  --color-amber: #C8922E;
+  --color-bronze: #8C6B3C;
+  --color-offwhite: #F5F2ED;
+  --nav-height: 80px;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  background-color: var(--color-black);
+  color: var(--color-offwhite);
+  font-family: var(--font-inter);
+  line-height: 1.6;
+  overflow-x: hidden;
+}
+
+/* ─── Typography ─── */
+h1, h2, h3, h4 {
+  font-family: var(--font-cormorant);
+  font-weight: 400;
+  line-height: 1.05;
+}
+
+/* ─── Selection ─── */
+::selection {
+  background: var(--color-amber);
+  color: var(--color-black);
+}
+
+/* ─── Scrollbar ─── */
+::-webkit-scrollbar { width: 4px; }
+::-webkit-scrollbar-track { background: var(--color-black); }
+::-webkit-scrollbar-thumb { background: var(--color-charcoal); border-radius: 2px; }
+::-webkit-scrollbar-thumb:hover { background: var(--color-amber); }
+
+/* ─── Focus Ring ─── */
+:focus-visible {
+  outline: 2px solid var(--color-amber);
+  outline-offset: 3px;
+  border-radius: 2px;
+}
+
+/* ─── Layer components ─── */
+@layer components {
+  .btn-primary {
+    @apply inline-flex items-center gap-2 px-7 py-3.5 text-label-md uppercase tracking-[0.18em] text-se7en-black bg-se7en-amber font-sans font-medium transition-all duration-300 hover:bg-se7en-offwhite hover:text-se7en-black;
+  }
+  .btn-outline {
+    @apply inline-flex items-center gap-2 px-7 py-3.5 text-label-md uppercase tracking-[0.18em] text-se7en-amber border border-se7en-amber font-sans font-medium transition-all duration-300 hover:bg-se7en-amber hover:text-se7en-black;
+  }
+  .btn-ghost {
+    @apply inline-flex items-center gap-2 px-6 py-3 text-label-md uppercase tracking-[0.18em] text-se7en-offwhite font-sans font-medium transition-all duration-300 hover:text-se7en-amber;
+  }
+  .section-tag {
+    @apply inline-block text-label-sm uppercase tracking-[0.25em] text-se7en-amber font-sans mb-5;
+  }
+  .divider {
+    @apply w-12 h-px bg-se7en-amber;
+  }
+  .card-dark {
+    @apply bg-se7en-charcoal border border-white/5 overflow-hidden transition-all duration-500 hover:border-se7en-amber/30;
+  }
+  .input-dark {
+    @apply w-full bg-white/5 border border-white/10 text-se7en-offwhite placeholder:text-white/30 py-3.5 px-4 font-sans text-sm transition-all duration-300 focus:border-se7en-amber focus:outline-none focus:ring-0;
+  }
+  .label-dark {
+    @apply block text-label-sm uppercase tracking-[0.15em] text-white/50 mb-2 font-sans;
+  }
+  .nav-link {
+    @apply text-label-sm uppercase tracking-[0.18em] text-se7en-offwhite/80 font-sans transition-all duration-300 hover:text-se7en-amber relative;
+  }
+  .category-tag {
+    @apply inline-block text-[0.65rem] uppercase tracking-[0.2em] font-sans font-medium px-2.5 py-1 border;
+  }
+  .category-fashion { @apply category-tag text-se7en-amber border-se7en-amber/40 bg-se7en-amber/5; }
+  .category-music { @apply category-tag text-purple-300 border-purple-400/40 bg-purple-400/5; }
+  .category-creative { @apply category-tag text-blue-300 border-blue-400/40 bg-blue-400/5; }
+  .category-corporate { @apply category-tag text-green-300 border-green-400/40 bg-green-400/5; }
+  .category-college { @apply category-tag text-pink-300 border-pink-400/40 bg-pink-400/5; }
+}
+
+/* ─── Reduced Motion ─── */
+@media (prefers-reduced-motion: reduce) {
+  *, ::before, ::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* ─── Marquee ─── */
+.marquee-track {
+  display: flex;
+  width: max-content;
+  animation: marquee 35s linear infinite;
+}
+
+/* ─── Masonry grid ─── */
+.masonry-grid {
+  columns: 3;
+  column-gap: 1rem;
+}
+@media (max-width: 1024px) { .masonry-grid { columns: 2; } }
+@media (max-width: 640px) { .masonry-grid { columns: 1; } }
+.masonry-item {
+  break-inside: avoid;
+  margin-bottom: 1rem;
+  display: block;
+}
